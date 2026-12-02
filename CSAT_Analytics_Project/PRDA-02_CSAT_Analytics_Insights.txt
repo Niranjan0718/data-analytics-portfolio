@@ -1,0 +1,22 @@
+PRDA-02 | CSAT ANALYTICS USING POWER BI
+WRITTEN INSIGHTS
+
+Dataset: 1,000 customer service call records, 13 attributes, 1-30 October 2020.
+
+1. Billing is the dominant call driver. Billing Question accounts for 716 of 1,000 calls (71.6%), followed by Payments with 157 calls (15.7%) and Service Outage with 127 calls (12.7%). Reducing billing-related contacts is the biggest opportunity to cut call volume.
+
+2. SLA compliance has room to improve. 610 calls (61.0%) were handled within SLA. The remaining 390 calls (39.0%) fall outside it: Below SLA with 262 calls (26.2%) and Above SLA with 128 calls (12.8%).
+
+3. Negative sentiment is high. The Negative Sentiment indicator is 0.54, meaning about 54% of interactions carry negative sentiment. These calls should be reviewed, starting with billing, to find root causes.
+
+4. The Call Center is the largest single channel but not the majority. Call-Center handles 33.3% of calls, while Email (26.1%), Chatbot (22.7%) and Web (17.9%) together carry about 66.7% of contacts.
+
+5. Call volume is uneven across the month. Daily calls averaged about 33 (1,000 calls over 30 days), but the busiest day reached 51 calls, roughly 53% above average. Staffing should follow demand rather than a flat daily schedule.
+
+6. Average call duration is 25.15, which gives a baseline for measuring handling-time improvements after any process changes.
+
+7. Geographic coverage is broad. The map covers 47 US states plus the District of Columbia, and the State slicer lets managers isolate any state to find regional demand spikes.
+
+8. Data limitations: the data covers one month only, and some CSAT scores are zero, so it is unclear whether these mean zero satisfaction or missing feedback. These should be clarified before average CSAT is reported.
+
+Recommendations: reduce billing calls through clearer statements and self-service help; raise SLA compliance; act on negative-sentiment calls; plan staffing for peak days; strengthen Email, Chatbot and Web support; and extend the data beyond one month.
