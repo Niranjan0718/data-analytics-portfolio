@@ -1,37 +1,34 @@
-## 📊 Featured Project
+# Hi, I'm [NIRANJAN R] 👋
 
-### 01. Supply Chain Analysis
+### Aspiring Data Analyst | Business Intelligence Enthusiast
 
-**Project Overview**
+I'm an aspiring Data Analyst passionate about transforming raw data into meaningful insights and supporting data-driven business decisions.
 
-An end-to-end Supply Chain Analysis project focused on analyzing supply chain operations, evaluating supplier performance, examining data quality, and identifying operational insights through data analytics and visualization.
+## Technical Skills
 
-**Tools & Technologies**
-- Microsoft Excel
-- Power BI
-- DAX
-- Data Cleaning
-- Data Visualization
+- **Excel:** Data Cleaning, Pivot Tables, Data Analysis
+- **Power BI:** Dashboard Development, DAX, Data Visualization
+- **SQL:** Data Querying, Data Manipulation
+- **Python:** Data Analysis and Data Processing
 
-**Project Components**
-- Dataset Analysis
-- Data Quality Analysis
-- Excel Analysis
-- Power BI Dashboard
-- Diagnostic Report
-- Business Insights
-- Final Report
-- Project Presentation
+## Featured Projects
 
-**Project Structure**
+### 1. Supply Chain Analysis
+End-to-end supply chain analytics project focused on supplier performance, inventory, manufacturing, and operational efficiency.
 
-Explore the complete project folders in this repository:
+### 2. HR Analytics
+Data analysis project focused on workforce insights and HR metrics.
 
-- `01_Dataset_Analysis`
-- `02_Power_Bi`
-- `03_Diagnostic_Report`
-- `04_Insights`
-- `05_Final_Report`
-- `06_Presentation`
+### 3. Customer Satisfaction Analysis
+Analysis of customer satisfaction and service performance.
 
-**Project Status:** Completed
+## Portfolio
+
+Explore my projects and analytical work:
+
+[Data Analytics Portfolio](YOUR-REPOSITORY-LINK)
+
+## Connect With Me
+
+- LinkedIn: [Your LinkedIn URL]
+- Email: [Your Professional Email]
